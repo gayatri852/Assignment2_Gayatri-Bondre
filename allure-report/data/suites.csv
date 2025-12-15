@@ -1,0 +1,6 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","2611","Admin Login Test","chromium","Tue Dec 02 13:34:22 IST 2025","passed","Tue Dec 02 13:34:25 IST 2025","","login.spec.ts","",""
+"","20999","Admin: full CRUD (create → update name → replace image → delete first image)","chromium","Mon Dec 15 12:42:16 IST 2025","passed","Mon Dec 15 12:42:37 IST 2025","","admin-create-and-update-product-image.spec.ts","",""
+"","14049","Admin Login + Create Product","chromium","Tue Dec 02 13:34:07 IST 2025","failed","Tue Dec 02 13:34:21 IST 2025","","admin-create-product.spec.ts","",""
+"","14243","Admin: full CRUD (create → update name → replace image → delete first image → verify)","chromium","Tue Dec 02 13:34:26 IST 2025","failed","Tue Dec 02 13:34:41 IST 2025","","product details in the database post-update.spec.ts","",""
+"","5741","Admin: create product then update its name","chromium","Tue Dec 02 13:34:02 IST 2025","passed","Tue Dec 02 13:34:07 IST 2025","","admin-create-and-update-product.spec.ts","",""
